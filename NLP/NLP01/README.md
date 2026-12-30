@@ -1,6 +1,6 @@
 # AIFFEL Campus Online Code Peer Review Templete
 - 코더 : (코더 이름 작성)
-- 리뷰어 : (리뷰어 이름 작성)
+- 리뷰어 : 주재윤
 
 
 # PRT(Peer Review Template)
